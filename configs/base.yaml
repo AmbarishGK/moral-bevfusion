@@ -1,0 +1,6 @@
+defaults:
+  - data: nuscenes
+  - model: bevfusion
+runtime:
+  seed: 42
+  output_dir: ./outputs

@@ -1,0 +1,4 @@
+* text=auto
+docs/** linguist-documentation
+*.ipynb notebook
+*.pt filter=lfs diff=lfs merge=lfs -text

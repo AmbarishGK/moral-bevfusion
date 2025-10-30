@@ -1,0 +1,3 @@
+type: BEVFusion
+vision_encoder: ViT-B
+lidar_encoder: VoxelNet

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: MORAL-BEVFusion: Counterfactual Reasoning with LiDAR-Camera BEVFusion
+message: "If you use this software or code, please cite using the metadata below."
+authors:
+  - family-names: Govindarajulukaliamurthi
+    given-names: Ambarish
+    orcid: "https://www.linkedin.com/in/ambarishgk/"
+    affiliation: San Jose State University
+  - family-names: Liu
+    given-names: Kaikai
+    affiliation: San Jose State University
+date-released: "2025-10-30"
+version: "0.1.0"
+repository-code: "https://github.com/ambarishgk/moral-bevfusion"
